@@ -4,17 +4,17 @@
     "url": "https://funky.yuzhda.com/",
     "icon": "https://icons.duckduckgo.com/ip3/funky.yuzhda.com.ico",
     "slug": "funky",
-    "status": "down",
-    "uptime": "85.60%",
-    "uptimeDay": "100.00%",
+    "status": "up",
+    "uptime": "85.56%",
+    "uptimeDay": "67.46%",
     "uptimeWeek": "58.51%",
-    "uptimeMonth": "60.39%",
-    "uptimeYear": "67.82%",
-    "time": 5171,
-    "timeDay": 15454,
-    "timeWeek": 12648,
-    "timeMonth": 11319,
-    "timeYear": 6827,
+    "uptimeMonth": "59.32%",
+    "uptimeYear": "67.73%",
+    "time": 5191,
+    "timeDay": 14353,
+    "timeWeek": 12593,
+    "timeMonth": 11342,
+    "timeYear": 6840,
     "dailyMinutesDown": {
       "2025-12-31": 378,
       "2025-12-30": 310,
@@ -155,7 +155,8 @@
       "2026-11-23": 1440,
       "2026-11-22": 1440,
       "2026-11-21": 1440,
-      "2026-11-20": 1209
+      "2026-11-20": 1209,
+      "2026-12-05": 469
     }
   }
 ]
